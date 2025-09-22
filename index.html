@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Travel Blog - Explore the World</title>
+  <style>
+    :root{--accent:#3b82f6;--muted:#64748b;--bg:#f8fafc;--card:#ffffff;--radius:14px}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:var(--bg);color:#0f172a}
+    header{background:linear-gradient(90deg,#dbeafe,#eff6ff);padding:30px 18px;text-align:center}
+    header h1{margin:0;font-size:1.8rem;color:var(--accent)}
+    header p{margin:6px 0 0;color:var(--muted)}
+
+    .container{max-width:1100px;margin:24px auto;padding:0 18px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+    .card{background:var(--card);border-radius:var(--radius);box-shadow:0 6px 18px rgba(15,23,42,0.08);overflow:hidden;display:flex;flex-direction:column}
+    .card img{width:100%;height:180px;object-fit:cover}
+    .card-content{padding:16px;flex:1;display:flex;flex-direction:column}
+    .card-content h3{margin:0 0 8px;font-size:1.2rem;color:#0f172a}
+    .card-content p{margin:0 0 12px;color:var(--muted);font-size:0.95rem;flex:1}
+    .card-content a{align-self:flex-start;background:var(--accent);color:#fff;padding:8px 14px;border-radius:8px;text-decoration:none;font-size:0.9rem}
+
+    footer{padding:22px 18px;text-align:center;color:var(--muted);font-size:.9rem;margin-top:30px}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Travel Blog</h1>
+    <p>Exploring destinations, cultures, and experiences across the world</p>
+  </header>
+
+  <main class="container">
+    <section class="grid">
+      <article class="card">
+        <img src="https://source.unsplash.com/600x400/?paris,eiffel" alt="Paris">
+        <div class="card-content">
+          <h3>Paris, France</h3>
+          <p>The city of lights, romance, and culture. Visit the Eiffel Tower, Louvre Museum, and stroll along the Seine.</p>
+          <a href="#">Read More</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://source.unsplash.com/600x400/?tokyo,city" alt="Tokyo">
+        <div class="card-content">
+          <h3>Tokyo, Japan</h3>
+          <p>A vibrant city where tradition meets modernity. Explore temples, bustling markets, and futuristic tech hubs.</p>
+          <a href="#">Read More</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://source.unsplash.com/600x400/?newyork,city" alt="New York">
+        <div class="card-content">
+          <h3>New York, USA</h3>
+          <p>The city that never sleeps. From Times Square to Central Park, experience the energy of NYC.</p>
+          <a href="#">Read More</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://source.unsplash.com/600x400/?bali,beach" alt="Bali">
+        <div class="card-content">
+          <h3>Bali, Indonesia</h3>
+          <p>A tropical paradise with lush rice terraces, serene temples, and pristine beaches perfect for relaxation.</p>
+          <a href="#">Read More</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://source.unsplash.com/600x400/?rome,colosseum" alt="Rome">
+        <div class="card-content">
+          <h3>Rome, Italy</h3>
+          <p>Step back in time with ancient ruins, Vatican treasures, and authentic Italian cuisine in the Eternal City.</p>
+          <a href="#">Read More</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://source.unsplash.com/600x400/?sydney,opera" alt="Sydney">
+        <div class="card-content">
+          <h3>Sydney, Australia</h3>
+          <p>Famous for the Opera House and Harbour Bridge, Sydney offers stunning beaches and a laid-back vibe.</p>
+          <a href="#">Read More</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 My Travel Blog. Built for inspiration and exploration.
+  </footer>
+</body>
+</html>
